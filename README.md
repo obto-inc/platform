@@ -114,9 +114,23 @@ Where your client supports plugins (Claude Code, Claude Cowork, Codex), prefer t
 
 ---
 
+## Agent Discovery & Google A2A
+
+OBTO publishes machine-readable discovery endpoints alongside the remote MCP server (`3.5.155`):
+
+- **MCP Server Card:** [`https://www.obto.co/.well-known/mcp.json`](https://www.obto.co/.well-known/mcp.json)
+- **Official MCP Registry:** `co.obto/obto` (`3.5.155`) at [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/?q=obto)
+- **Google A2A Agent Card (v1.0 & v0.3):** [`https://www.obto.co/.well-known/agent-card.json`](https://www.obto.co/.well-known/agent-card.json) -> [`POST https://www.obto.co/api/ob_www/a2a`](https://www.obto.co/site/ob/a2a-agent-protocol)
+- **OpenAPI, API Catalog & Auth Reference:** [`/.well-known/openapi.json`](https://www.obto.co/.well-known/openapi.json) · [`/.well-known/api-catalog`](https://www.obto.co/.well-known/api-catalog) · [`/.well-known/ai-catalog.json`](https://www.obto.co/.well-known/ai-catalog.json) · [`/.well-known/auth.md`](https://www.obto.co/.well-known/auth.md) · [`/llms.txt`](https://www.obto.co/llms.txt)
+
+---
+
 ## Links
 
 - **Website:** [obto.co](https://www.obto.co)
+- **Getting Started:** [obto.co/site/ob/getting-started](https://www.obto.co/site/ob/getting-started)
+- **Google A2A on OBTO:** [obto.co/site/ob/a2a-agent-protocol](https://www.obto.co/site/ob/a2a-agent-protocol)
+- **Book a Demo:** [obto.co/site/ob/book-a-demo](https://www.obto.co/site/ob/book-a-demo)
 - **Documentation:** [docs.obto.co](https://docs.obto.co)
 - **Terms of Service:** [obto.co/site/ob/terms](https://www.obto.co/site/ob/terms)
 - **Privacy Policy:** [obto.co/site/ob/privacy](https://www.obto.co/site/ob/privacy)
